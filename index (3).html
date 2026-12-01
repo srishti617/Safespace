@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11182a">
+  <meta name="description" content="A friendly, private-first toolkit for checking suspicious links and learning safer digital habits.">
+  <title>SafeSpace — Cybersecurity, made human</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="SafeSpace home"><span class="brand-mark">✳</span><span>safe<span class="brand-light">space</span></span></a>
+    <nav aria-label="Main navigation"><a href="#tools">Tools</a><a href="#habits">Your safety</a></nav>
+    <a class="top-cta" href="#tools">Get a quick check <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR FRIENDLY CYBER SIDEKICK</div>
+        <h1>Pause. Check.<br><span>Browse with confidence.</span></h1>
+        <p>Little checks can make a big difference. Spot link red flags, strengthen a password, and build safer habits — all in one private space.</p>
+        <a class="button button-primary" href="#tools">Explore the tools <span aria-hidden="true">↓</span></a>
+        <div class="privacy-note"><span aria-hidden="true">◉</span> Private by design · Nothing you enter is sent anywhere</div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a protected digital space" role="img">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="spark spark-a">✦</div><div class="spark spark-b">✳</div>
+        <div class="shield"><div class="shield-inner"><span class="shield-check">✓</span><span class="shield-word">YOU'RE<br>IN CONTROL</span></div></div>
+        <div class="float-card card-link"><span class="mini-icon pink">↗</span><span><b>Link check</b><small>Look before you click</small></span><span class="mini-ok">✓</span></div>
+        <div class="float-card card-lock"><span class="mini-icon yellow">⌑</span><span><b>Privacy first</b><small>Your data stays yours</small></span></div>
+        <div class="art-caption">A little more confidence, every day.</div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Privacy promise">
+      <span>✳ MADE FOR EVERYDAY INTERNET LIFE</span><span>✳ NO SIGN-UP REQUIRED</span><span>✳ CHECKS HAPPEN ON YOUR DEVICE</span>
+    </section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-heading"><div><div class="eyebrow">YOUR MINI SECURITY LAB</div><h2>Two quick checks.<br><span>More peace of mind.</span></h2></div><p>Use these as helpful signals, not a final verdict. When something feels off, trust your instincts and verify through an official channel.</p></div>
+      <div class="tool-grid">
+        <article class="tool-card link-tool">
+          <div class="tool-top"><span class="tool-icon icon-lilac">↗</span><span class="tool-tag">LINK CHECKER</span></div>
+          <h3>Does this link look suspicious?</h3><p>Check a URL for common warning signs before you open it.</p>
+          <form id="url-form" class="input-row"><label class="sr-only" for="url-input">Website link to check</label><input id="url-input" type="text" inputmode="url" autocomplete="url" placeholder="Paste a link, like https://example.com" required><button class="button button-dark" type="submit">Check link <span aria-hidden="true">→</span></button></form>
+          <div class="result" id="url-result" aria-live="polite" hidden></div>
+          <div class="tool-foot"><span aria-hidden="true">⌑</span> The check runs right here in your browser.</div>
+        </article>
+
+        <article class="tool-card password-tool">
+          <div class="tool-top"><span class="tool-icon icon-peach">✳</span><span class="tool-tag">PASSWORD CHECKUP</span></div>
+          <h3>Give your password a checkup.</h3><p>See how well it holds up. Your password is never saved or shared.</p>
+          <div class="input-row password-row"><label class="sr-only" for="password-input">Password to check</label><input id="password-input" type="password" autocomplete="new-password" placeholder="Type a sample password"><button class="reveal-button" type="button" id="toggle-password" aria-label="Show password">Show</button></div>
+          <div class="strength-line"><div class="strength-track"><span id="strength-fill"></span></div><span id="strength-label">WAITING</span></div>
+          <ul class="password-tips" id="password-tips"><li>Use 12 or more characters</li><li>Mix words, numbers & symbols</li><li>Avoid personal details or reused passwords</li></ul>
+          <div class="tool-foot"><span aria-hidden="true">◉</span> For privacy, avoid entering a password you currently use.</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="habits-section" id="habits">
+      <div class="habits-intro"><div class="eyebrow">SMALL STEPS, STRONGER YOU</div><h2>Your everyday<br><span>security reset.</span></h2><p>Tap what you’ve already done today. Your progress stays saved on this device.</p><div class="progress-wrap"><div class="progress-label"><span>YOUR CHECK-IN</span><b id="progress-count">0 of 4</b></div><div class="progress-track"><span id="habit-progress"></span></div></div></div>
+      <div class="habit-list">
+        <label class="habit"><input type="checkbox" class="habit-check"><span class="custom-check">✓</span><span class="habit-emoji">🔐</span><span><b>Turn on two-step sign-in</b><small>Add a second lock to your important accounts.</small></span><span class="habit-arrow">↗</span></label>
+        <label class="habit"><input type="checkbox" class="habit-check"><span class="custom-check">✓</span><span class="habit-emoji">🧩</span><span><b>Use a different password for each account</b><small>A password manager can help you keep track.</small></span><span class="habit-arrow">↗</span></label>
+        <label class="habit"><input type="checkbox" class="habit-check"><span class="custom-check">✓</span><span class="habit-emoji">🔎</span><span><b>Check the sender before tapping a link</b><small>Unexpected urgency is a reason to slow down.</small></span><span class="habit-arrow">↗</span></label>
+        <label class="habit"><input type="checkbox" class="habit-check"><span class="custom-check">✓</span><span class="habit-emoji">⬆️</span><span><b>Install the latest device updates</b><small>Updates often include important security fixes.</small></span><span class="habit-arrow">↗</span></label>
+      </div>
+    </section>
+    <section class="closing"><span>YOU'VE GOT THIS</span><p>Stay curious. Stay kind to yourself. Stay a little safer online.</p><span class="closing-spark">✳</span></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">✳</span><span>safe<span class="brand-light">space</span></span></a><span>Made for learning, not fear. <span id="year"></span></span><a href="#home">Back to top ↑</a></footer>
+  <script>
+    const urlForm = document.querySelector('#url-form');
+    const urlResult = document.querySelector('#url-result');
+    const shorteners = new Set(['bit.ly','tinyurl.com','t.co','goo.gl','is.gd','cutt.ly','ow.ly','buff.ly','shorturl.at']);
+    urlForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const raw = document.querySelector('#url-input').value.trim();
+      const candidate = /^https?:\/\//i.test(raw) ? raw : `https://${raw}`;
+      let parsed;
+      try { parsed = new URL(candidate); } catch { showUrlResult('bad', 'That doesn’t look like a valid web address.', ['Check for a typo and include a domain such as example.com.']); return; }
+      if (!['http:','https:'].includes(parsed.protocol) || !parsed.hostname.includes('.')) { showUrlResult('bad', 'That doesn’t look like a standard website address.', ['Use a web address with a domain, such as example.com.']); return; }
+      const host = parsed.hostname.toLowerCase().replace(/^www\./,'');
+      const flags = [];
+      if (parsed.protocol !== 'https:') flags.push('This link does not use HTTPS, so the connection may not be encrypted.');
+      if (parsed.username || parsed.password) flags.push('The address contains login information before the domain, which can be misleading.');
+      if (/^\d{1,3}(?:\.\d{1,3}){3}$/.test(host)) flags.push('The link uses a numeric IP address instead of a familiar domain name.');
+      if (host.startsWith('xn--') || host.split('.').some(part => part.startsWith('xn--'))) flags.push('The domain uses special encoded characters that can resemble other letters.');
+      if (shorteners.has(host)) flags.push('This is a shortened link, so its destination is hidden.');
+      if (host.split('.').length > 4) flags.push('This address has several subdomain levels. Check carefully which part is the actual domain.');
+      if (/[\u0000-\u0020]/.test(raw)) flags.push('The address contains unusual spaces or control characters.');
+      if (flags.length) showUrlResult('caution', 'Take a closer look before opening.', flags);
+      else showUrlResult('good', 'No common warning signs found.', ['The format looks ordinary, but this cannot confirm that a site is safe. Only open links you expected and trust.']);
+    });
+    function showUrlResult(kind, title, items) {
+      urlResult.hidden = false;
+      urlResult.className = `result ${kind}`;
+      urlResult.replaceChildren();
+      const heading = document.createElement('strong'); heading.textContent = title; urlResult.append(heading);
+      const list = document.createElement('ul');
+      items.forEach(item => { const li = document.createElement('li'); li.textContent = item; list.append(li); });
+      urlResult.append(list);
+    }
+
+    const passwordInput = document.querySelector('#password-input');
+    const fill = document.querySelector('#strength-fill');
+    const strengthLabel = document.querySelector('#strength-label');
+    const tips = document.querySelector('#password-tips');
+    passwordInput.addEventListener('input', () => {
+      const value = passwordInput.value;
+      if (!value) { fill.style.width = '0%'; fill.dataset.level = ''; strengthLabel.textContent = 'WAITING'; tips.innerHTML = '<li>Use 12 or more characters</li><li>Mix words, numbers & symbols</li><li>Avoid personal details or reused passwords</li>'; return; }
+      let score = 0;
+      if (value.length >= 12) score++;
+      if (value.length >= 16) score++;
+      if (/[a-z]/.test(value) && /[A-Z]/.test(value)) score++;
+      if (/\d/.test(value)) score++;
+      if (/[^A-Za-z0-9]/.test(value)) score++;
+      if (/(.)\1{2,}/.test(value) || /1234|abcd|qwerty|password/i.test(value)) score = Math.max(0, score - 2);
+      const level = score <= 1 ? 'weak' : score <= 3 ? 'fair' : 'strong';
+      const width = level === 'weak' ? '28%' : level === 'fair' ? '62%' : '100%';
+      fill.style.width = width; fill.dataset.level = level; strengthLabel.textContent = level.toUpperCase();
+      const suggestions = [];
+      if (value.length < 12) suggestions.push('Try making it at least 12 characters long.');
+      if (!/[A-Z]/.test(value) || !/[a-z]/.test(value)) suggestions.push('Mix uppercase and lowercase letters.');
+      if (!/\d/.test(value) && !/[^A-Za-z0-9]/.test(value)) suggestions.push('Add a number or symbol, or use a longer passphrase.');
+      if (/(.)\1{2,}|1234|abcd|qwerty|password/i.test(value)) suggestions.push('Avoid common patterns and repeated characters.');
+      if (!suggestions.length) suggestions.push('Nice mix. Make sure it’s unique and not based on personal details.');
+      tips.replaceChildren(...suggestions.map(text => { const li = document.createElement('li'); li.textContent = text; return li; }));
+    });
+    document.querySelector('#toggle-password').addEventListener('click', (event) => {
+      const visible = passwordInput.type === 'password'; passwordInput.type = visible ? 'text' : 'password';
+      event.currentTarget.textContent = visible ? 'Hide' : 'Show'; event.currentTarget.setAttribute('aria-label', visible ? 'Hide password' : 'Show password');
+    });
+
+    const habitChecks = [...document.querySelectorAll('.habit-check')];
+    const progressCount = document.querySelector('#progress-count');
+    const habitProgress = document.querySelector('#habit-progress');
+    try {
+      const saved = JSON.parse(localStorage.getItem('safespace-habits') || '[]');
+      habitChecks.forEach((check, index) => { check.checked = saved[index] === true; });
+    } catch { /* Storage may be unavailable in private browsing. */ }
+    function updateProgress() {
+      const done = habitChecks.filter(check => check.checked).length;
+      progressCount.textContent = `${done} of ${habitChecks.length}`;
+      habitProgress.style.width = `${(done / habitChecks.length) * 100}%`;
+      try { localStorage.setItem('safespace-habits', JSON.stringify(habitChecks.map(check => check.checked))); } catch { /* The check-in still works for this visit. */ }
+    }
+    habitChecks.forEach(check => check.addEventListener('change', updateProgress));
+    updateProgress();
+    document.querySelector('#year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
